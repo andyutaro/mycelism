@@ -4688,3 +4688,9 @@ To github.com:andyutaro/mycelism.git
 warning: in the working copy of 'logs/launchd_stderr.log', CRLF will be replaced by LF the next time Git touches it
 To github.com:andyutaro/mycelism.git
    eee28b6e..424b1fd1  main -> main
+warning: in the working copy of 'logs/launchd_stderr.log', CRLF will be replaced by LF the next time Git touches it
+ssh_dispatch_run_fatal: Connection to 20.27.177.113 port 22: Can't assign requested address
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.

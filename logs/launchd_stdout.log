@@ -82766,3 +82766,46 @@ Filtered out 0 files in 534μs
 Emitting files
 Emitted 1418 files to `public` in 850ms
 Done processing 1361 files in 2m
+[main a661e64e] auto update
+ 2 files changed, 97 insertions(+)
+
+  処理中: コリョウ 🐙 個漁 is Beautiful〜小さな漁の素晴らしいライフスタイル...
+  ❌ エラー: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChpoupQbHiXfB2T4Lo97E'}
+  処理中: オタヨリ ✉️ おたよりが来なくてInstaも大変！どうするサカナカイギ🐟...
+  ❌ エラー: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChpouqeVzMuGhfv9ijKWC'}
+  処理中: クラシ 🐟 サカナをつまみにこれからの人生どうする話🐟...
+  ❌ エラー: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChpouriFRF7WmjW7bP8Y7'}
+  処理中: 🎊Star Award🎊ローカルポッドキャスター賞受賞！ありがとうございました！...
+  ❌ エラー: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chpout57FNmY7T1penWXk'}
+  処理中: クラゲ🪼抽象度の低いサカナあるある〜respect.桃山商事...
+  ❌ エラー: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chpouu67uJkQ8PGxkUAxu'}
+  処理中: テイチアミ🐟定置網2026シーズン終了！今年の海はどうだった？...
+  ❌ エラー: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chpouv795AvdrdWxPBZHz'}
+  処理中: サカナカイギ🎣釣り人と漁港問題。結局どうアプローチする？...
+  ❌ エラー: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chpouw9thZQajxQPt2BE8'}
+
+📻 mimoriradio を処理中...
+  新着なし
+📋 Updatesセクションを更新しました
+
+🔗 ノート間リンクを解析中...
+
+🏗 ビルド中...
+
+📤 GitHubにpush中...
+
+🌿 完了！ 新規処理: 0件
+🌿 ノート間リンクの解析を開始します...
+
+🌿 完了: 0件のノートにリンクを追加しました
+
+ Quartz v4.5.2  
+
+Cleaned output directory `public` in 54ms
+Found 1361 input files from `content` in 17ms
+Parsing input files using 4 threads
+Parsed 1361 Markdown files in 2m
+Filtered out 0 files in 575μs
+Emitting files
+Emitted 1418 files to `public` in 857ms
+Done processing 1361 files in 2m

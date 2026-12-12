@@ -4975,3 +4975,6 @@ http.client.IncompleteRead: IncompleteRead(31955 bytes read, 96579 more expected
 warning: in the working copy of 'logs/launchd_stderr.log', CRLF will be replaced by LF the next time Git touches it
 To github.com:andyutaro/mycelism.git
    d9b27fec..94ecdd70  main -> main
+warning: in the working copy of 'logs/launchd_stderr.log', CRLF will be replaced by LF the next time Git touches it
+To github.com:andyutaro/mycelism.git
+   94ecdd70..a768087d  main -> main
